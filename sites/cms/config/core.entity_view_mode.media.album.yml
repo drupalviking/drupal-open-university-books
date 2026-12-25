@@ -1,0 +1,11 @@
+uuid: f7153f77-b982-4f90-b825-2a22414ddd36
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.album
+label: Album
+description: null
+targetEntityType: media
+cache: true

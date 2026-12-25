@@ -1,0 +1,23 @@
+uuid: c98c6ed6-2168-40d4-8858-1abe5845ee99
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hike
+  module:
+    - node
+id: hikes
+label: Hikes
+type: 'canonical_entities:node'
+pattern: '/hikes/[node:title]'
+selection_criteria:
+  d5c379b4-6242-4f38-93e9-2fc1f26541d0:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      hike: hike
+selection_logic: and
+weight: -10
+relationships: {  }

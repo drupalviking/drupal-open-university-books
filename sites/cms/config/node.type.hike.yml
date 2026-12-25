@@ -1,0 +1,20 @@
+uuid: 6fffe0de-5016-4829-be8c-21fbc8d71d00
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+    - search_api_exclude
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+  search_api_exclude:
+    enabled: true
+name: Hike
+type: hike
+description: 'A hike or photo walk the club organizes, with its date, meeting place, distance and difficulty.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

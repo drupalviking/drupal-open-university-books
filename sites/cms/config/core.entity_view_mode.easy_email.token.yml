@@ -1,0 +1,11 @@
+uuid: 697df3f2-3ba2-4f37-a843-caeb184ebe7b
+langcode: en
+status: true
+dependencies:
+  module:
+    - easy_email
+id: easy_email.token
+label: Token
+description: null
+targetEntityType: easy_email
+cache: true

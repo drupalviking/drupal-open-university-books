@@ -1,0 +1,31 @@
+uuid: d4c25e54-d88f-4ec1-8e94-13d1fd5093f9
+langcode: en
+status: false
+dependencies:
+  module:
+    - announcements_feed
+active_version: e409926e0a976ca9
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: announce_block
+        label: 'Announcements Feed'
+        label_display: '0'
+        provider: announcements_feed
+    fallback_metadata:
+      slot_definitions: null
+  ba9c7263bee161ed:
+    settings:
+      default_settings:
+        id: announce_block
+        label: 'Announcements Feed'
+        label_display: '0'
+        provider: announcements_feed
+    fallback_metadata:
+      slot_definitions: null
+label: 'Announcements Feed'
+id: block.announce_block
+provider: announcements_feed
+source: block
+source_local_id: announce_block

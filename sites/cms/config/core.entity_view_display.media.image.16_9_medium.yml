@@ -1,0 +1,45 @@
+uuid: 4b3c3c24-5a09-4f93-aa64-35ba65d98a26
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.16_9_medium
+    - field.field.media.image.field_license
+    - field.field.media.image.field_media_image
+    - field.field.media.image.field_photographer
+    - field.field.media.image.field_source
+    - field.field.media.image.field_tags
+    - field.field.media.image.field_themes
+    - media.type.image
+    - responsive_image.styles.16_9_medium
+  module:
+    - responsive_image
+_core:
+  default_config_hash: 0DUDujwsSMrFkiW7EdMTowlIIsHRSsbXmFd6pjP_uU0
+id: media.image.16_9_medium
+targetEntityType: media
+bundle: image
+mode: 16_9_medium
+content:
+  field_media_image:
+    type: responsive_image
+    label: visually_hidden
+    settings:
+      responsive_image_style: 16_9_medium
+      image_link: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  created: true
+  field_license: true
+  field_photographer: true
+  field_source: true
+  field_tags: true
+  field_themes: true
+  langcode: true
+  name: true
+  thumbnail: true
+  uid: true

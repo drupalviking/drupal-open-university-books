@@ -1,0 +1,9 @@
+uuid: 41374ca5-2cae-490a-94f5-63e5ecd57767
+langcode: en
+status: true
+dependencies: {  }
+name: Areas
+vid: areas
+description: 'Regions, and the hills and places in them.'
+weight: 0
+new_revision: false

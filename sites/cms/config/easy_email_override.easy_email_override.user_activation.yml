@@ -1,0 +1,25 @@
+uuid: e6a1fec4-83a5-4ecc-9c98-bc9c5ee3080f
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: iHV3jqNkXYMOf_TEDLGkIUKLyV0stVw2kgHIDVu81lk
+id: user_activation
+label: 'User: Account Activation'
+module: user
+key: status_activated
+easy_email_type: user_activation
+param_map:
+  -
+    source: account
+    destination: recipient_uid
+copied_fields:
+  from: false
+  reply_to: false
+  to: false
+  cc: false
+  bcc: false
+  subject: false
+  body_html: false
+  body_plain: false
+  attachments: false

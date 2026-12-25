@@ -1,0 +1,17 @@
+{
+    "_hash": "c2bc7766708fb933419e50de29b8c999bd854b2305798b4e616fe9b60b400a7b",
+    "patches": {
+        "drupal/facets": [
+            {
+                "package": "drupal/facets",
+                "description": "Facets Exposed Filters: no fatal error when a Search API view has no results, e.g. a disabled index (https://www.drupal.org/project/facets/issues/3540239; MR !317 rerolled for 3.0.7)",
+                "url": "patches/facets-3540239-null-results.patch",
+                "sha256": "ce9e8e721e058a571185b2349bca0c1879918d7e08d71079f0791f01c62f1b23",
+                "depth": 1,
+                "extra": {
+                    "provenance": "root"
+                }
+            }
+        ]
+    }
+}

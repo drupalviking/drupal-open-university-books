@@ -1,0 +1,4 @@
+api_key: pinecone_api_key
+hostname: ''
+region: null
+cloud_provider: null

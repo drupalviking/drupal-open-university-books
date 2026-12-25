@@ -1,0 +1,33 @@
+uuid: ce06234e-daca-401f-93d4-f0888496fb79
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.gallery
+  module:
+    - language
+    - node
+id: albums_es
+label: Álbumes
+type: 'canonical_entities:node'
+pattern: '/albumes/[node:title]'
+selection_criteria:
+  3ae4d909-e69a-4546-a5f0-754537c44b63:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      gallery: gallery
+  b4aaf0c7-53bc-4a05-b751-af2e070211fa:
+    id: language
+    negate: false
+    context_mapping:
+      language: 'node:langcode:language'
+    langcodes:
+      es: es
+selection_logic: and
+weight: -20
+relationships:
+  'node:langcode:language':
+    label: Language

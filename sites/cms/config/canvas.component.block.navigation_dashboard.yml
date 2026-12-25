@@ -1,0 +1,31 @@
+uuid: eb46afa7-d5a4-4d19-a4a9-8b83638e04de
+langcode: en
+status: false
+dependencies:
+  module:
+    - dashboard
+active_version: f12381df32bf001b
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: navigation_dashboard
+        label: 'Navigation Dashboard'
+        label_display: '0'
+        provider: dashboard
+    fallback_metadata:
+      slot_definitions: null
+  96919a0c9b7ec9ae:
+    settings:
+      default_settings:
+        id: navigation_dashboard
+        label: 'Navigation Dashboard'
+        label_display: '0'
+        provider: dashboard
+    fallback_metadata:
+      slot_definitions: null
+label: 'Navigation Dashboard'
+id: block.navigation_dashboard
+provider: dashboard
+source: block
+source_local_id: navigation_dashboard

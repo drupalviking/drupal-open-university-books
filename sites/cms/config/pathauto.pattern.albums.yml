@@ -1,0 +1,23 @@
+uuid: febf5adc-b4af-4ff2-9b89-5a6362d0f204
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.gallery
+  module:
+    - node
+id: albums
+label: Albums
+type: 'canonical_entities:node'
+pattern: '/galleries/[node:title]'
+selection_criteria:
+  8236daa9-3916-42d5-8e0b-c1eeb3221888:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      gallery: gallery
+selection_logic: and
+weight: -9
+relationships: {  }

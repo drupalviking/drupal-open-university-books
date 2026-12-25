@@ -1,0 +1,21 @@
+uuid: 5742c6b0-9079-4c8b-a1c2-7895c57ebb08
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_meeting_place
+field_name: field_meeting_place
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

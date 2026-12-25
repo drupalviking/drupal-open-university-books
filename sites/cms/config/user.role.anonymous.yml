@@ -1,0 +1,20 @@
+uuid: a0677f83-fb8d-4eb6-b4a8-bc260a93e0e1
+langcode: en
+status: true
+dependencies:
+  module:
+    - comment
+    - klaro
+    - media
+    - system
+_core:
+  default_config_hash: j5zLMOdJBqC0bMvSdth5UebkprJB8g_2FXHqhfpJzow
+id: anonymous
+label: 'Anonymous user'
+weight: 0
+is_admin: false
+permissions:
+  - 'access comments'
+  - 'access content'
+  - 'use klaro'
+  - 'view media'

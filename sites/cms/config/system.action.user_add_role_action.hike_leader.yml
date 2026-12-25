@@ -1,0 +1,14 @@
+uuid: e5cc9630-04a7-424a-9961-7cf89699a76f
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.hike_leader
+  module:
+    - user
+id: user_add_role_action.hike_leader
+label: 'Add the Hike leader role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: hike_leader

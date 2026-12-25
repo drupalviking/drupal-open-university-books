@@ -1,0 +1,8 @@
+uuid: 3a988ef7-4de9-443d-a95f-2ed7a2922f52
+langcode: en
+status: true
+dependencies: {  }
+id: day_date_and_time
+label: 'Day, date and time'
+locked: false
+pattern: 'l, j F Y \a\t H:i'

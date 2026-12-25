@@ -1,0 +1,12 @@
+uuid: 323be539-2031-4869-8c47-28b8bad3126f
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - trash
+id: node_purge_action
+label: 'Permanently delete content item'
+type: node
+plugin: 'entity:purge_action:node'
+configuration: {  }

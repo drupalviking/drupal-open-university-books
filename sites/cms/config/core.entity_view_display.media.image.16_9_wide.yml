@@ -1,0 +1,72 @@
+uuid: 97c65eec-6719-4158-913e-330cbaa57c97
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.16_9_wide
+    - field.field.media.image.field_license
+    - field.field.media.image.field_media_image
+    - field.field.media.image.field_photographer
+    - field.field.media.image.field_source
+    - field.field.media.image.field_tags
+    - field.field.media.image.field_themes
+    - media.type.image
+    - responsive_image.styles.16_9_wide
+  module:
+    - link
+    - options
+    - responsive_image
+_core:
+  default_config_hash: 0YGmOUy7MFSzWZwr2F41VJl5X0R7-fYNrrSVLV_bHGk
+id: media.image.16_9_wide
+targetEntityType: media
+bundle: image
+mode: 16_9_wide
+content:
+  field_license:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_media_image:
+    type: responsive_image
+    label: visually_hidden
+    settings:
+      responsive_image_style: 16_9_wide
+      image_link: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_photographer:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_source:
+    type: link
+    label: inline
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+hidden:
+  created: true
+  field_tags: true
+  field_themes: true
+  langcode: true
+  name: true
+  thumbnail: true
+  uid: true
